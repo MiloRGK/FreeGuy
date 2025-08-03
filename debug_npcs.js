@@ -1,0 +1,1 @@
+console.log('=== NPC DEBUG INFO ==='); console.log('NPCs:', this.npcs.map(npc => ({ name: npc.name, currentAction: npc.currentAction, needsDecision: npc.needsDecision, health: Math.round(npc.health), hunger: Math.round(npc.needs.hunger), thirst: Math.round(npc.needs.thirst) })));console.log('=== END DEBUG INFO ===');
